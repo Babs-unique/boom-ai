@@ -12,7 +12,7 @@ import Footer from './components/Footer.tsx'
 
 export default function App() {
   return (
-    <div className="bg-[#080808] min-h-screen">
+    <div className="bg-[#080808] min-h-screen overflow-x-hidden">
       <Nav />
       <main>
         <Hero />
