@@ -28,19 +28,27 @@ export default function AdvisorControl() {
         </div>
 
         {/* Right: 2x2 card grid */}
-        <div className="sm:grid sm:grid-cols-2 gap-4 flex flex-wrap">
-          {ADVISOR_POINTS.map(point => (
-            <div
-              key={point.title}
-              className="bg-[#0E0E0E] border border-white/[0.07] rounded-2xl p-5 hover:-translate-y-0.5 hover:shadow-[0_8px_32px_rgba(0,0,0,0.4)] hover:border-white/[0.12] transition-all duration-200"
-            >
-              <div className="text-[22px] mb-3">{point.icon}</div>
-              <div className="text-[13.5px] font-semibold text-white mb-2 leading-snug">
-                {point.title}
-              </div>
-              <div className="text-[12.5px] text-white/45 leading-[1.65]">{point.description}</div>
-            </div>
-          ))}
+      <div className="sm:grid sm:grid-cols-2 gap-4 flex flex-wrap">
+{ADVISOR_POINTS.map(point => { 
+                const IconComponent = point.icon;
+                
+                return (
+                <div
+                    key={point.title}
+                    className="bg-[#0E0E0E] border border-white/[0.07] rounded-2xl p-5 hover:-translate-y-0.5 hover:shadow-[0_8px_32px_rgba(0,0,0,0.4)] hover:border-white/[0.12] transition-all duration-200"
+                >
+                    <div className="mb-3 bg-[#FF2D2D]/10 w-9 h-9 rounded-[10px] flex items-center justify-center text-[#FF2D2D]">
+                    <IconComponent size={22} />
+                    </div>
+                    <div className="text-[13.5px] font-semibold text-white mb-2 leading-snug">
+                    {point.title}
+                    </div>
+                    <div className="text-[12.5px] text-white/45 leading-[1.65]">
+                    {point.description}
+                    </div>
+                </div>
+                );
+            })}
         </div>
       </div>
     </section>

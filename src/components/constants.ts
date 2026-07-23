@@ -1,3 +1,4 @@
+import { Zap , Brain , ChartColumnBig , SquareCheck } from 'lucide-react'
 export const NAV_LINKS = ['Product', 'Why Boom', 'For Advisors', 'Pricing']
 
 export const TRUSTED_INSTITUTIONS = [
@@ -41,25 +42,25 @@ export const WORKFLOW_STEPS = [
 
 export const ADVISOR_POINTS = [
   {
-    icon: '⚡',
+    icon: Zap,
     title: 'AI surfaces the signal',
     description:
       'Boom processes thousands of data points your advisors never have time to review — attendance drops, grade trends, financial aid gaps, registration hesitation.',
   },
   {
-    icon: '🧠',
+    icon: Brain,
     title: 'Advisors make every call',
     description:
       "Boom doesn't act autonomously. Every recommendation goes to a human advisor who reviews the context, applies their judgment, and decides the response.",
   },
   {
-    icon: '✅',
+    icon: SquareCheck,
     title: 'One click to approve',
     description:
       "A structured case view shows the student's situation at a glance. Advisors approve, modify, or dismiss — then move on. The workflow is built around their time.",
   },
   {
-    icon: '📊',
+    icon: ChartColumnBig,
     title: 'Every outcome is tracked',
     description:
       'Boom records what happened after each intervention so institutions can learn which approaches work and demonstrate ROI to leadership.',
